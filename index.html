@@ -11,8 +11,8 @@
 .hero-inner{position:relative;z-index:1}.eyebrow{display:inline-block;padding:6px 12px;border:1px solid #ffffff70;border-radius:99px;background:#ffffff20;font-size:11px;font-weight:850;letter-spacing:2px;text-transform:uppercase}
 h1{font-size:clamp(34px,7vw,50px);line-height:1.04;letter-spacing:-1.8px;margin:12px 0 8px;font-weight:950}.hero p{margin:0;color:#fff9fc;font-size:15px}
 main{width:min(920px,100%);margin:24px auto;padding:0 15px 40px}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;padding:6px;margin:0 auto 18px;max-width:760px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
-.tabs button{border:0;border-radius:13px;background:transparent;padding:12px 7px;font:800 14px system-ui;color:var(--muted);cursor:pointer;transition:.18s}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:6px;margin:0 auto 18px;max-width:900px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.tabs button{border:0;border-radius:13px;background:transparent;padding:12px 5px;font:800 13px system-ui;color:var(--muted);cursor:pointer;transition:.18s}
 .tabs button.active{background:linear-gradient(135deg,var(--pink),#f17eaa);color:white;box-shadow:0 5px 13px #e84f9138}
 .panel{background:#ffffffed;border:1px solid var(--line);border-radius:23px;padding:22px;box-shadow:var(--shadow);margin-bottom:16px}
 .panel-heading{display:flex;align-items:center;gap:12px;margin:0 0 19px}.heading-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:var(--rose);font-size:20px}.panel h2{margin:0;font-size:21px;letter-spacing:-.4px}.subheading{margin:2px 0 0;color:var(--muted);font-size:13px}
@@ -28,16 +28,16 @@ main{width:min(920px,100%);margin:24px auto;padding:0 15px 40px}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.stat{padding:15px;border-radius:17px;background:linear-gradient(145deg,#fff4f8,#fffafd);border:1px solid #f9e3ec}.stat small{color:var(--muted);display:block;font-size:12px;font-weight:750}.stat strong{font-size:clamp(20px,4vw,27px);color:var(--pink-dark);display:block;margin-top:3px;letter-spacing:-.7px}
 .datebar{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:16px}.datebar .field{flex:1;min-width:165px}
 .table-wrap{overflow-x:auto;margin-top:18px;border:1px solid #f5e3eb;border-radius:15px}table{width:100%;border-collapse:collapse;min-width:360px}th,td{text-align:left;padding:12px 13px;border-bottom:1px solid #f6e8ee}th{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);background:#fff8fb}tbody tr:last-child td{border-bottom:0}td:last-child,th:last-child{text-align:right}.money{font-weight:900;white-space:nowrap}.empty{text-align:center;color:var(--muted);padding:26px 10px}
-.sale{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:13px 2px;border-bottom:1px solid #f6e8ee}.sale:last-child{border:0}.sale small{display:block;color:var(--muted);font-size:12px}.sale-right{display:flex;align-items:center;gap:10px}.sale button{padding:8px 10px;font-size:12px}
+.sale{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:13px 2px;border-bottom:1px solid #f6e8ee}.sale:last-child{border:0}.sale small{display:block;color:var(--muted);font-size:12px}.sale-right{display:flex;align-items:center;gap:10px}.sale button{padding:8px 10px;font-size:12px}\n.chart-row{display:grid;grid-template-columns:minmax(105px,1fr) 2fr auto;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #f6e8ee;font-size:13px}.chart-row:last-child{border-bottom:0}.chart-track{height:11px;background:#ffedf4;border-radius:99px;overflow:hidden}.chart-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#df4385,#f4a0c1)}.chart-value{font-weight:850;white-space:nowrap}.highlight{padding:15px;border:1px solid #f7d8e5;border-radius:16px;background:linear-gradient(135deg,#fff1f7,#fffafd)}.highlight strong{display:block;color:var(--pink-dark);font-size:18px;margin-top:3px}
 .hidden{display:none!important}.foot{text-align:center;color:var(--muted);font-size:12px;margin:20px 0}.foot span{color:var(--pink-dark);font-weight:800}
 dialog{border:0;border-radius:22px;padding:0;width:min(420px,calc(100% - 28px));box-shadow:0 25px 80px #35101e55}dialog::backdrop{background:#2c142099;backdrop-filter:blur(4px)}.modal{padding:24px}.modal h2{margin:0 0 8px;font-size:22px}.modal p{color:var(--muted);line-height:1.6}.modal .actions{display:flex;gap:9px;justify-content:flex-end;margin-top:20px}.modal .actions .btn{flex:1}
 @media(max-width:650px){.grid{grid-template-columns:1fr 1fr}.grid .field:first-child{grid-column:span 2}.panel{padding:17px}.hero{padding:31px 15px 39px}}
-@media(max-width:420px){.tabs button{font-size:12px}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}.datebar .btn{flex:1}.sale{align-items:flex-start}.sale-right{gap:6px;flex-direction:column;align-items:flex-end}}
+@media(max-width:420px){.tabs button{font-size:11px;padding:11px 2px}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}.datebar .btn{flex:1}.sale{align-items:flex-start}.sale-right{gap:6px;flex-direction:column;align-items:flex-end}}
 </style></head>
 <body>
 <header class="hero"><div class="hero-inner"><div class="eyebrow">9.º B · Feira escolar</div><h1>Feirinha 9.º B ♡</h1><p>Regista as vendas. Nós fazemos as contas!</p></div></header>
 <main>
-<nav class="tabs"><button class="active" data-tab="caixa">🧾 &nbsp;Caixa</button><button data-tab="resumo">📊 &nbsp;Resumo</button><button data-tab="historico">📚 &nbsp;Histórico</button><button data-tab="stock">📦 &nbsp;Stock</button></nav>
+<nav class="tabs"><button class="active" data-tab="caixa">🧾 &nbsp;Caixa</button><button data-tab="resumo">📊 &nbsp;Resumo</button><button data-tab="historico">📚 &nbsp;Histórico</button><button data-tab="stock">📦 &nbsp;Stock</button><button data-tab="estatisticas">📈 &nbsp;Stats</button></nav>
 <section id="caixa">
 <div class="panel">
 <div class="panel-heading"><div class="heading-icon">🛍️</div><div><h2>Registar venda</h2><p class="subheading">Escolhe o produto e a quantidade.</p></div></div>
@@ -58,6 +58,30 @@ dialog{border:0;border-radius:22px;padding:0;width:min(420px,calc(100% - 28px));
 <div class="stats"><div class="stat"><small>Total faturado</small><strong id="dayRevenue">0,00 €</strong></div><div class="stat"><small>Unidades vendidas</small><strong id="dayUnits">0</strong></div><div class="stat"><small>N.º de registos</small><strong id="dayCount">0</strong></div></div>
 <div class="table-wrap"><table><thead><tr><th>Produto</th><th>Quantidade</th><th>Total</th></tr></thead><tbody id="summaryRows"></tbody></table></div></div><div class="panel"><div class="panel-heading"><div class="heading-icon">💶</div><div><h2>Resultado da feirinha</h2><p class="subheading">Faturação total menos despesas registadas.</p></div></div><div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="field"><label for="expenses">DESPESAS TOTAIS (€)</label><input id="expenses" type="number" min="0" step="0.01" value="128.96" inputmode="decimal"></div><div class="field"><label>FATURAÇÃO TOTAL</label><div class="preview-total" id="allRevenue" style="font-size:23px;padding:8px 0">0,00 €</div></div></div><div class="preview" style="margin-bottom:0"><div><div class="preview-name">Lucro / prejuízo estimado</div><div class="preview-math">Faturação total − despesas</div></div><div class="preview-total" id="profit">-128,96 €</div></div><button class="btn secondary" id="saveExpenses" style="margin-top:13px">Guardar despesas</button><p id="expenseFeedback" class="subheading" aria-live="polite"></p></div>
 </div></section>
+<section id="estatisticas" class="hidden">
+<div class="panel">
+<div class="panel-heading"><div class="heading-icon">📈</div><div><h2>Painel de estatísticas</h2><p class="subheading">Visão geral de todas as vendas registadas.</p></div></div>
+<div class="stats">
+<div class="stat"><small>Faturação total</small><strong id="statRevenue">0,00 €</strong></div>
+<div class="stat"><small>Unidades vendidas</small><strong id="statUnits">0</strong></div>
+<div class="stat"><small>Registos de venda</small><strong id="statCount">0</strong></div>
+<div class="stat"><small>Valor médio por venda</small><strong id="statAverage">0,00 €</strong></div>
+<div class="stat"><small>Lucro / prejuízo</small><strong id="statProfit">-128,96 €</strong></div>
+<div class="stat"><small>Dias com vendas</small><strong id="statDays">0</strong></div>
+</div>
+</div>
+<div class="panel">
+<div class="panel-heading"><div class="heading-icon">🏆</div><div><h2>Destaques</h2><p class="subheading">Os produtos e dias em maior destaque.</p></div></div>
+<div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+<div class="highlight"><small class="subheading">Produto mais vendido</small><strong id="statTopProduct">Ainda sem vendas</strong><small id="statTopQuantity" class="subheading">0 unidades</small></div>
+<div class="highlight"><small class="subheading">Melhor dia de faturação</small><strong id="statBestDay">—</strong><small id="statBestRevenue" class="subheading">0,00 €</small></div>
+</div>
+</div>
+<div class="panel">
+<div class="panel-heading"><div class="heading-icon">🍰</div><div><h2>Vendas por produto</h2><p class="subheading">Comparação da faturação de cada produto.</p></div></div>
+<div id="productChart"><div class="empty">Ainda não há vendas para mostrar.</div></div>
+</div>
+</section>
 <section id="stock" class="hidden"><div class="panel"><div class="panel-heading"><div class="heading-icon">📦</div><div><h2>Gestão de stock</h2><p class="subheading">Define quantas unidades ainda tens disponíveis de cada produto.</p></div></div><p class="subheading" style="margin:-8px 0 16px">Preenche o stock atual. Quando registares uma venda, a quantidade será descontada automaticamente. Deixa vazio se ainda não controlas esse produto.</p><div class="table-wrap"><table><thead><tr><th>Produto</th><th>Disponível</th><th>Estado</th></tr></thead><tbody id="stockRows"></tbody></table></div><button class="btn primary" id="saveStock" style="margin-top:16px">Guardar stock</button><p id="stockFeedback" class="subheading" aria-live="polite"></p></div></section>
 <section id="historico" class="hidden"><div class="panel">
 <div class="panel-heading"><div class="heading-icon">📚</div><div><h2>Histórico de vendas</h2><p class="subheading">Consulta ou corrige os registos.</p></div></div>
@@ -90,8 +114,20 @@ function updateToday(){const t=totals(daySales(today()));$("todayRevenue").textC
 function updateSummary(){const date=$("summaryDate").value||today(),list=daySales(date),t=totals(list);$("dayRevenue").textContent=euro(t.revenue);$("dayUnits").textContent=t.units;$("dayCount").textContent=t.count;const rows=PRODUCTS.map(p=>{const matches=list.filter(s=>s.name===p[0]);return {name:p[0],qty:matches.reduce((a,s)=>a+s.quantity,0),total:matches.reduce((a,s)=>a+s.total,0)}}).filter(x=>x.qty>0);$("summaryRows").innerHTML=rows.length?rows.map(r=>"<tr><td>"+esc(r.name)+"</td><td>"+r.qty+"</td><td class='money'>"+euro(r.total)+"</td></tr>").join(""):"<tr><td colspan='3' class='empty'>Ainda não há vendas neste dia.</td></tr>"}
 function updateHistory(){const date=$("historyDate").value,list=sales.filter(s=>!date||s.date===date).slice().reverse();$("salesList").innerHTML=list.length?list.map(s=>"<div class='sale'><div><b>"+esc(s.name)+" × "+s.quantity+"</b><small>"+s.date+" · "+euro(s.unitPrice)+" cada</small></div><div class='sale-right'><b class='money'>"+euro(s.total)+"</b><button class='btn danger' data-delete='"+esc(s.id)+"'>Apagar</button></div></div>").join(""):"<div class='empty'>Ainda não há vendas registadas.</div>";$("salesList").querySelectorAll("[data-delete]").forEach(b=>b.addEventListener("click",()=>{deleteId=b.dataset.delete;$("deleteDialog").showModal()}))}
 function updateFinancials(){$("expenses").value=expenses.toFixed(2);const revenue=sales.reduce((a,s)=>a+s.total,0),profit=Math.round((revenue-expenses)*100)/100;$("allRevenue").textContent=euro(revenue);$("profit").textContent=euro(profit);$("profit").style.color=profit>=0?"var(--green)":"var(--pink-dark)"}
+function updateStatistics(){
+const total=totals(sales),profit=Math.round((total.revenue-expenses)*100)/100;
+$("statRevenue").textContent=euro(total.revenue);$("statUnits").textContent=total.units;$("statCount").textContent=total.count;
+$("statAverage").textContent=euro(total.count?total.revenue/total.count:0);$("statProfit").textContent=euro(profit);$("statProfit").style.color=profit>=0?"var(--green)":"var(--pink-dark)";
+const days={};sales.forEach(s=>{days[s.date]=(days[s.date]||0)+s.total});
+const dayEntries=Object.entries(days).sort((a,b)=>b[1]-a[1]);$("statDays").textContent=dayEntries.length;
+$("statBestDay").textContent=dayEntries.length?new Date(dayEntries[0][0]+"T12:00:00").toLocaleDateString("pt-PT"):"—";$("statBestRevenue").textContent=dayEntries.length?euro(dayEntries[0][1]):"0,00 €";
+const products=PRODUCTS.map(([name])=>{const rows=sales.filter(s=>s.name===name);return {name,qty:rows.reduce((n,s)=>n+s.quantity,0),revenue:rows.reduce((n,s)=>n+s.total,0)}}).filter(p=>p.qty>0).sort((a,b)=>b.qty-a.qty);
+$("statTopProduct").textContent=products.length?products[0].name:"Ainda sem vendas";$("statTopQuantity").textContent=products.length?products[0].qty+" unidades vendidas":"0 unidades";
+const byRevenue=products.slice().sort((a,b)=>b.revenue-a.revenue),max=byRevenue.length?byRevenue[0].revenue:0;
+$("productChart").innerHTML=byRevenue.length?byRevenue.map(p=>"<div class='chart-row'><b>"+esc(p.name)+"</b><div class='chart-track'><div class='chart-fill' style='width:"+(max?Math.max(2,p.revenue/max*100):0)+"%'></div></div><span class='chart-value'>"+euro(p.revenue)+"</span></div>").join(""):"<div class='empty'>Ainda não há vendas para mostrar.</div>";
+}
 function updateStock(){const rows=PRODUCTS.map(([name])=>{const n=stock[name];return "<tr><td>"+esc(name)+"</td><td><input aria-label=\"Stock de "+esc(name)+"\" data-stock-name=\""+esc(name)+"\" type=\"number\" min=\"0\" max=\"9999\" step=\"1\" placeholder=\"Não definido\" value=\""+(n===undefined?"":n)+"\" style=\"width:105px;padding:9px;border:1px solid var(--line);border-radius:10px\"></td><td>"+(n===undefined?"<span style=\"color:var(--muted)\">Por definir</span>":n===0?"<b style=\"color:#b42336\">Esgotado</b>":n<=5?"<b style=\"color:#b7791f\">Poucas unidades</b>":"<b style=\"color:var(--green)\">Disponível</b>")+"</td></tr>"}).join("");$("stockRows").innerHTML=rows}
-function refresh(){updateToday();updateSummary();updateHistory();updateFinancials();updateStock();calc()}
+function refresh(){updateToday();updateSummary();updateHistory();updateFinancials();updateStatistics();updateStock();calc()}
 $("product").innerHTML=PRODUCTS.map((p,i)=>"<option value='"+i+"'>"+esc(p[0])+" — "+euro(p[1])+"</option>").join("");$("product").value=12;
 $("saleDate").value=today();$("summaryDate").value=today();$("historyDate").value=today();
 $("product").addEventListener("change",calc);$("quantity").addEventListener("input",calc);
@@ -103,6 +139,6 @@ $("summaryDate").addEventListener("change",updateSummary);$("historyDate").addEv
 $("csvBtn").onclick=()=>{const date=$("summaryDate").value||today(),list=daySales(date),rows=[["Produto","Quantidade","Preço unitário","Total","Data"],...list.map(s=>[s.name,s.quantity,s.unitPrice.toFixed(2).replace(".",","),s.total.toFixed(2).replace(".",","),s.date])];const csv="\uFEFF"+rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(";")).join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));a.download="feirinha-9B-"+date+".csv";a.click();URL.revokeObjectURL(a.href)};
 $("saveStock").addEventListener("click",()=>{const next={...stock};let invalid=false;document.querySelectorAll("[data-stock-name]").forEach(input=>{const name=input.dataset.stockName,raw=input.value.trim();if(raw===""){delete next[name];return}const n=Number(raw);if(!Number.isInteger(n)||n<0||n>9999){invalid=true;return}next[name]=n});if(invalid){alert("O stock tem de ser um número inteiro entre 0 e 9999.");return}stock=next;persistStock();$("stockFeedback").textContent="Stock guardado com sucesso!";refresh()});
 $("saveExpenses").addEventListener("click",()=>{const raw=$("expenses").value,n=Number(raw);if(raw.trim()===""||!Number.isFinite(n)||n<0){alert("Introduz despesas válidas (valor igual ou superior a 0 €).");return}expenses=Math.round(n*100)/100;persistExpenses();$("expenseFeedback").textContent="Despesas guardadas!";updateFinancials()});
-document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));["caixa","resumo","historico","stock"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));refresh()}));
+document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));["caixa","resumo","historico","stock","estatisticas"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));refresh()}));
 calc();refresh();
 </script></body></html>
