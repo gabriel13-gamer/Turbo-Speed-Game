@@ -2,53 +2,72 @@
 <html lang="pt-PT">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#e94f91"><title>Feirinha 9.º B — Caixa</title>
+<meta name="theme-color" content="#e94f91"><title>Feirinha 9.º B</title>
 <style>
-:root{--pink:#e94f91;--pink2:#ffdeeb;--ink:#30232a;--muted:#806d76;--paper:#fffafd;--line:#f4c7d9;--green:#198754;--shadow:0 12px 35px #8f31551a}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#fff1f7,#fffafd 48%,#fff5f9);color:var(--ink);font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
-header{background:linear-gradient(120deg,#e94f91,#f58ab6);color:white;padding:26px 18px 30px;text-align:center;border-radius:0 0 30px 30px;box-shadow:var(--shadow)}
-header .tag{font-size:12px;letter-spacing:2px;text-transform:uppercase;opacity:.9;font-weight:800}h1{font-size:clamp(28px,6vw,42px);line-height:1.05;margin:8px 0 5px}header p{margin:0;opacity:.95}
-main{width:min(1050px,100%);margin:22px auto;padding:0 14px 40px}.tabs{display:flex;gap:8px;margin-bottom:16px;background:#fff;padding:6px;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
-.tabs button{flex:1;border:0;border-radius:11px;background:transparent;padding:11px 8px;font-weight:800;color:var(--muted);cursor:pointer}.tabs button.active{background:var(--pink);color:white}
-.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);margin-bottom:16px}.panel h2{margin:0 0 14px;font-size:21px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.field label{display:block;font-size:13px;font-weight:800;color:var(--muted);margin:0 0 6px}.field select,.field input{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px;background:#fffafd;color:var(--ink);font:inherit;outline:none}.field select:focus,.field input:focus{border-color:var(--pink)}
-.total-preview{display:flex;align-items:center;justify-content:space-between;background:#fff0f6;border:1px dashed var(--pink);border-radius:14px;padding:13px 15px;margin:14px 0}.total-preview strong{font-size:25px;color:var(--pink)}
-.btn{border:0;border-radius:12px;padding:12px 17px;font:inherit;font-weight:850;cursor:pointer}.primary{background:var(--pink);color:white}.secondary{background:#fff0f6;color:#a52e62;border:1px solid var(--line)}.danger{background:#fff0f0;color:#b42336;border:1px solid #ffd0d0}.btn:active{transform:scale(.98)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#fff3f8;border-radius:15px;padding:13px}.stat small{color:var(--muted);display:block;font-weight:700}.stat strong{font-size:clamp(19px,4vw,27px);color:var(--pink);display:block;margin-top:3px}
-.datebar{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:15px}.datebar .field{flex:1;min-width:170px}
-table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid #f6e1ea}th{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}td:last-child,th:last-child{text-align:right}.money{font-weight:850;white-space:nowrap}.empty{text-align:center;color:var(--muted);padding:24px 10px}.sale{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid #f6e1ea}.sale:last-child{border:0}.sale small{display:block;color:var(--muted)}.sale button{padding:7px 10px;font-size:12px}
-.hidden{display:none!important}.foot{text-align:center;color:var(--muted);font-size:12px;margin:20px 0}
-dialog{border:0;border-radius:20px;padding:0;width:min(420px,calc(100% - 28px));box-shadow:0 25px 80px #35101e55}dialog::backdrop{background:#2c142099;backdrop-filter:blur(3px)}.modal{padding:22px}.modal h2{margin:0 0 8px}.modal p{color:var(--muted)}.modal .actions{display:flex;gap:9px;justify-content:flex-end;margin-top:18px}
-@media(max-width:520px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}.panel{padding:14px}.tabs button{font-size:13px}}
+:root{--pink:#e84f91;--pink-dark:#bd326d;--rose:#fff0f6;--ink:#34232c;--muted:#8a7480;--line:#f4d0df;--white:#fff;--shadow:0 16px 42px #a63c6814}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 10% 5%,#ffe1ed 0,transparent 35%),radial-gradient(ellipse at 95% 30%,#ffeaf2 0,transparent 28%),#fff9fc;color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.hero{position:relative;overflow:hidden;padding:38px 18px 48px;text-align:center;color:#fff;background:linear-gradient(125deg,#d83f80,#f17eaa 58%,#f6a8c6);border-radius:0 0 34px 34px;box-shadow:0 12px 35px #d94d8826}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#ffffff42;font-size:110px;font-weight:300}.hero:before{left:5%;top:-25px;transform:rotate(-18deg)}.hero:after{right:7%;bottom:-45px;transform:rotate(15deg)}
+.hero-inner{position:relative;z-index:1}.eyebrow{display:inline-block;padding:6px 12px;border:1px solid #ffffff70;border-radius:99px;background:#ffffff20;font-size:11px;font-weight:850;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(34px,7vw,50px);line-height:1.04;letter-spacing:-1.8px;margin:12px 0 8px;font-weight:950}.hero p{margin:0;color:#fff9fc;font-size:15px}
+main{width:min(920px,100%);margin:24px auto;padding:0 15px 40px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:6px;margin:0 auto 18px;max-width:620px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.tabs button{border:0;border-radius:13px;background:transparent;padding:12px 7px;font:800 14px system-ui;color:var(--muted);cursor:pointer;transition:.18s}
+.tabs button.active{background:linear-gradient(135deg,var(--pink),#f17eaa);color:white;box-shadow:0 5px 13px #e84f9138}
+.panel{background:#ffffffed;border:1px solid var(--line);border-radius:23px;padding:22px;box-shadow:var(--shadow);margin-bottom:16px}
+.panel-heading{display:flex;align-items:center;gap:12px;margin:0 0 19px}.heading-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;background:var(--rose);font-size:20px}.panel h2{margin:0;font-size:21px;letter-spacing:-.4px}.subheading{margin:2px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:1.4fr .8fr 1fr;gap:13px}.field label{display:block;font-size:12px;font-weight:850;letter-spacing:.3px;color:var(--muted);margin:0 0 7px}
+.field select,.field input{width:100%;min-width:0;border:1.5px solid var(--line);border-radius:13px;padding:13px 12px;background:#fffafd;color:var(--ink);font:inherit;outline:none;transition:.15s}
+.field select:focus,.field input:focus{border-color:var(--pink);box-shadow:0 0 0 3px #e84f911a}
+.quantity-control{display:flex;align-items:center;gap:6px}.quantity-control input{text-align:center;font-weight:800;padding:12px 5px;appearance:textfield;-moz-appearance:textfield}.quantity-control input::-webkit-inner-spin-button,.quantity-control input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.stepper{flex:0 0 34px;height:44px;border:1px solid var(--line);border-radius:11px;background:var(--rose);color:var(--pink-dark);font-size:21px;font-weight:800;cursor:pointer}
+.preview{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 0;padding:16px 17px;border-radius:17px;background:linear-gradient(110deg,#fff0f6,#fff8fb);border:1px dashed #e98ab2}
+.preview-name{font-weight:850}.preview-math{font-size:13px;color:var(--muted);margin-top:2px}.preview-total{font-size:clamp(25px,5vw,32px);font-weight:950;color:var(--pink-dark);white-space:nowrap;letter-spacing:-1px}
+.btn{border:0;border-radius:13px;padding:12px 17px;font:850 14px system-ui;cursor:pointer;transition:transform .12s,filter .12s}.btn:active{transform:scale(.98)}.btn:hover{filter:brightness(.98)}
+.primary{width:100%;padding:15px;background:linear-gradient(110deg,#df4385,#f17eaa);color:#fff;box-shadow:0 8px 18px #e84f912b;font-size:15px}.secondary{background:var(--rose);color:var(--pink-dark);border:1px solid var(--line)}.danger{background:#fff0f0;color:#b42336;border:1px solid #ffd0d0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.stat{padding:15px;border-radius:17px;background:linear-gradient(145deg,#fff4f8,#fffafd);border:1px solid #f9e3ec}.stat small{color:var(--muted);display:block;font-size:12px;font-weight:750}.stat strong{font-size:clamp(20px,4vw,27px);color:var(--pink-dark);display:block;margin-top:3px;letter-spacing:-.7px}
+.datebar{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:16px}.datebar .field{flex:1;min-width:165px}
+.table-wrap{overflow-x:auto;margin-top:18px;border:1px solid #f5e3eb;border-radius:15px}table{width:100%;border-collapse:collapse;min-width:360px}th,td{text-align:left;padding:12px 13px;border-bottom:1px solid #f6e8ee}th{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);background:#fff8fb}tbody tr:last-child td{border-bottom:0}td:last-child,th:last-child{text-align:right}.money{font-weight:900;white-space:nowrap}.empty{text-align:center;color:var(--muted);padding:26px 10px}
+.sale{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:13px 2px;border-bottom:1px solid #f6e8ee}.sale:last-child{border:0}.sale small{display:block;color:var(--muted);font-size:12px}.sale-right{display:flex;align-items:center;gap:10px}.sale button{padding:8px 10px;font-size:12px}
+.hidden{display:none!important}.foot{text-align:center;color:var(--muted);font-size:12px;margin:20px 0}.foot span{color:var(--pink-dark);font-weight:800}
+dialog{border:0;border-radius:22px;padding:0;width:min(420px,calc(100% - 28px));box-shadow:0 25px 80px #35101e55}dialog::backdrop{background:#2c142099;backdrop-filter:blur(4px)}.modal{padding:24px}.modal h2{margin:0 0 8px;font-size:22px}.modal p{color:var(--muted);line-height:1.6}.modal .actions{display:flex;gap:9px;justify-content:flex-end;margin-top:20px}.modal .actions .btn{flex:1}
+@media(max-width:650px){.grid{grid-template-columns:1fr 1fr}.grid .field:first-child{grid-column:span 2}.panel{padding:17px}.hero{padding:31px 15px 39px}}
+@media(max-width:420px){.tabs button{font-size:12px}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}.datebar .btn{flex:1}.sale{align-items:flex-start}.sale-right{gap:6px;flex-direction:column;align-items:flex-end}}
 </style></head>
 <body>
-<header><div class="tag">9.º B · Feira escolar</div><h1>♡ Feirinha 9.º B ♡</h1><p>Caixa de vendas e resumo do dia</p></header>
+<header class="hero"><div class="hero-inner"><div class="eyebrow">9.º B · Feira escolar</div><h1>Feirinha 9.º B ♡</h1><p>Regista as vendas. Nós fazemos as contas!</p></div></header>
 <main>
-<div class="tabs"><button class="active" data-tab="caixa">🧾 Registar venda</button><button data-tab="resumo">📊 Resumo</button><button data-tab="historico">📚 Histórico</button></div>
+<nav class="tabs"><button class="active" data-tab="caixa">🧾 &nbsp;Caixa</button><button data-tab="resumo">📊 &nbsp;Resumo</button><button data-tab="historico">📚 &nbsp;Histórico</button></nav>
 <section id="caixa">
-<div class="panel"><h2>Nova venda</h2><div class="grid">
-<div class="field"><label for="product">Produto</label><select id="product"></select></div>
-<div class="field"><label for="quantity">Quantidade</label><input id="quantity" type="number" min="1" max="999" step="1" value="1" inputmode="numeric"></div>
-<div class="field"><label for="saleDate">Data da venda</label><input id="saleDate" type="date"></div>
-</div><div class="total-preview"><div><b id="previewName">Gomas</b><div id="previewMath" style="color:var(--muted);font-size:13px">0,50 € × 1</div></div><strong id="previewTotal">0,50 €</strong></div>
-<button class="btn primary" id="confirmOpen" style="width:100%">Confirmar venda</button>
+<div class="panel">
+<div class="panel-heading"><div class="heading-icon">🛍️</div><div><h2>Registar venda</h2><p class="subheading">Escolhe o produto e a quantidade.</p></div></div>
+<div class="grid">
+<div class="field"><label for="product">PRODUTO</label><select id="product"></select></div>
+<div class="field"><label for="quantity">QUANTIDADE</label><div class="quantity-control"><button class="stepper" id="minus" type="button" aria-label="Diminuir">−</button><input id="quantity" type="number" min="1" max="999" step="1" value="1" inputmode="numeric"><button class="stepper" id="plus" type="button" aria-label="Aumentar">+</button></div></div>
+<div class="field"><label for="saleDate">DATA DA VENDA</label><input id="saleDate" type="date"></div>
 </div>
-<div class="panel"><h2>Resumo de hoje</h2><div class="stats"><div class="stat"><small>Faturação</small><strong id="todayRevenue">0,00 €</strong></div><div class="stat"><small>Unidades</small><strong id="todayUnits">0</strong></div><div class="stat"><small>Vendas</small><strong id="todayCount">0</strong></div></div></div>
+<div class="preview"><div><div class="preview-name" id="previewName">Gomas</div><div class="preview-math" id="previewMath">0,50 € × 1</div></div><div class="preview-total" id="previewTotal">0,50 €</div></div>
+<button class="btn primary" id="confirmOpen">✓ &nbsp; Confirmar venda</button>
+</div>
+<div class="panel"><div class="panel-heading"><div class="heading-icon">✨</div><div><h2>Resumo de hoje</h2><p class="subheading">O movimento da feirinha neste dia.</p></div></div>
+<div class="stats"><div class="stat"><small>Faturação</small><strong id="todayRevenue">0,00 €</strong></div><div class="stat"><small>Unidades</small><strong id="todayUnits">0</strong></div><div class="stat"><small>Vendas</small><strong id="todayCount">0</strong></div></div></div>
 </section>
-<section id="resumo" class="hidden">
-<div class="panel"><h2>Resumo por dia</h2><div class="datebar"><div class="field"><label for="summaryDate">Escolher dia</label><input type="date" id="summaryDate"></div><button class="btn secondary" id="todayBtn">Hoje</button><button class="btn secondary" id="csvBtn">Exportar CSV</button></div>
+<section id="resumo" class="hidden"><div class="panel">
+<div class="panel-heading"><div class="heading-icon">📊</div><div><h2>Resumo por dia</h2><p class="subheading">Vê quanto foi vendido de cada produto.</p></div></div>
+<div class="datebar"><div class="field"><label for="summaryDate">ESCOLHER DIA</label><input type="date" id="summaryDate"></div><button class="btn secondary" id="todayBtn">Hoje</button><button class="btn secondary" id="csvBtn">↓ CSV</button></div>
 <div class="stats"><div class="stat"><small>Total faturado</small><strong id="dayRevenue">0,00 €</strong></div><div class="stat"><small>Unidades vendidas</small><strong id="dayUnits">0</strong></div><div class="stat"><small>N.º de registos</small><strong id="dayCount">0</strong></div></div>
-<div style="overflow-x:auto;margin-top:18px"><table><thead><tr><th>Produto</th><th>Quantidade</th><th>Total</th></tr></thead><tbody id="summaryRows"></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Produto</th><th>Quantidade</th><th>Total</th></tr></thead><tbody id="summaryRows"></tbody></table></div>
 </div></section>
-<section id="historico" class="hidden"><div class="panel"><h2>Vendas registadas</h2><div class="datebar"><div class="field"><label for="historyDate">Filtrar por dia</label><input type="date" id="historyDate"></div><button class="btn secondary" id="allHistory">Todas</button></div><div id="salesList"></div></div></section>
-<p class="foot">Os dados ficam guardados neste navegador. Exporta o resumo em CSV para teres uma cópia.</p>
+<section id="historico" class="hidden"><div class="panel">
+<div class="panel-heading"><div class="heading-icon">📚</div><div><h2>Histórico de vendas</h2><p class="subheading">Consulta ou corrige os registos.</p></div></div>
+<div class="datebar"><div class="field"><label for="historyDate">FILTRAR POR DIA</label><input type="date" id="historyDate"></div><button class="btn secondary" id="allHistory">Todas</button></div><div id="salesList"></div>
+</div></section>
+<p class="foot">Feito com <span>♡</span> para a Feirinha 9.º B · Os dados ficam guardados neste navegador.</p>
 </main>
-<dialog id="confirmDialog"><div class="modal"><h2>Confirmar venda?</h2><p id="confirmText"></p><div class="actions"><button class="btn secondary" id="cancelSale">Cancelar</button><button class="btn primary" id="saveSale">Sim, registar</button></div></div></dialog>
+<dialog id="confirmDialog"><div class="modal"><h2>Confirmar venda?</h2><p id="confirmText"></p><div class="actions"><button class="btn secondary" id="cancelSale">Voltar</button><button class="btn primary" id="saveSale">Sim, registar</button></div></div></dialog>
 <dialog id="deleteDialog"><div class="modal"><h2>Apagar esta venda?</h2><p>Esta ação não pode ser desfeita.</p><div class="actions"><button class="btn secondary" id="cancelDelete">Cancelar</button><button class="btn danger" id="doDelete">Apagar</button></div></div></dialog>
 <script>
-const PRODUCTS=[
-["Brownies",1.20],["Fatia de bolo",1.50],["Cookies",1.00],["Panquecas simples",1.20],["Panquecas com nutella",1.70],["Açaí",3.50],["Brigadeiros de chocolate e leite ninho",1.00],["Cachorro c/ bebida",2.50],["Cachorro s/ bebida",1.50],["Pizza c/ bebida",2.50],["Pizza s/ bebida",1.50],["Bebida",1.00],["Gomas",0.50],["Pipocas",0.50],["Batatas",1.00]
-];
+const PRODUCTS=[["Brownies",1.20],["Fatia de bolo",1.50],["Cookies",1.00],["Panquecas simples",1.20],["Panquecas com nutella",1.70],["Açaí",3.50],["Brigadeiros de chocolate e leite ninho",1.00],["Cachorro c/ bebida",2.50],["Cachorro s/ bebida",1.50],["Pizza c/ bebida",2.50],["Pizza s/ bebida",1.50],["Bebida",1.00],["Gomas",0.50],["Pipocas",0.50],["Batatas",1.00]];
 const KEY="feirinha9b_sales_v1";let sales=loadSales(),pending=null,deleteId=null;
 const $=id=>document.getElementById(id);
 function loadSales(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch{return []}}
@@ -57,18 +76,21 @@ function today(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth
 function euro(n){return n.toLocaleString("pt-PT",{style:"currency",currency:"EUR"})}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function product(){return PRODUCTS[Number($("product").value)]}
-function calc(){const p=product(),q=Math.max(1,Math.min(999,Math.floor(Number($("quantity").value)||1)));$("quantity").value=q;$("previewName").textContent=p[0];$("previewMath").textContent=euro(p[1])+" × "+q;$("previewTotal").textContent=euro(p[1]*q)}
+function validQuantity(){const raw=$("quantity").value.trim(),q=Number(raw);return raw!==""&&Number.isInteger(q)&&q>=1&&q<=999?q:null}
+function calc(){const p=product(),q=validQuantity();$("previewName").textContent=p[0];$("previewMath").textContent=euro(p[1])+" × "+(q===null?"—":q);$("previewTotal").textContent=q===null?"—":euro(p[1]*q);$("confirmOpen").disabled=q===null;$("confirmOpen").style.opacity=q===null?".55":"1"}
+function changeQuantity(delta){const q=validQuantity()??1;$("quantity").value=Math.max(1,Math.min(999,q+delta));calc()}
 function daySales(date){return sales.filter(s=>s.date===date)}
 function totals(list){return {revenue:list.reduce((a,s)=>a+s.total,0),units:list.reduce((a,s)=>a+s.quantity,0),count:list.length}}
 function updateToday(){const t=totals(daySales(today()));$("todayRevenue").textContent=euro(t.revenue);$("todayUnits").textContent=t.units;$("todayCount").textContent=t.count}
 function updateSummary(){const date=$("summaryDate").value||today(),list=daySales(date),t=totals(list);$("dayRevenue").textContent=euro(t.revenue);$("dayUnits").textContent=t.units;$("dayCount").textContent=t.count;const rows=PRODUCTS.map(p=>{const matches=list.filter(s=>s.name===p[0]);return {name:p[0],qty:matches.reduce((a,s)=>a+s.quantity,0),total:matches.reduce((a,s)=>a+s.total,0)}}).filter(x=>x.qty>0);$("summaryRows").innerHTML=rows.length?rows.map(r=>"<tr><td>"+esc(r.name)+"</td><td>"+r.qty+"</td><td class='money'>"+euro(r.total)+"</td></tr>").join(""):"<tr><td colspan='3' class='empty'>Ainda não há vendas neste dia.</td></tr>"}
-function updateHistory(){const date=$("historyDate").value,list=sales.filter(s=>!date||s.date===date).slice().reverse();$("salesList").innerHTML=list.length?list.map(s=>"<div class='sale'><div><b>"+esc(s.name)+" × "+s.quantity+"</b><small>"+s.date+" · "+euro(s.unitPrice)+" cada</small></div><div style='display:flex;align-items:center;gap:10px'><b class='money'>"+euro(s.total)+"</b><button class='btn danger' data-delete='"+s.id+"'>Apagar</button></div></div>").join(""):"<div class='empty'>Ainda não há vendas registadas.</div>";$("salesList").querySelectorAll("[data-delete]").forEach(b=>b.addEventListener("click",()=>{deleteId=b.dataset.delete;$("deleteDialog").showModal()}))}
+function updateHistory(){const date=$("historyDate").value,list=sales.filter(s=>!date||s.date===date).slice().reverse();$("salesList").innerHTML=list.length?list.map(s=>"<div class='sale'><div><b>"+esc(s.name)+" × "+s.quantity+"</b><small>"+s.date+" · "+euro(s.unitPrice)+" cada</small></div><div class='sale-right'><b class='money'>"+euro(s.total)+"</b><button class='btn danger' data-delete='"+esc(s.id)+"'>Apagar</button></div></div>").join(""):"<div class='empty'>Ainda não há vendas registadas.</div>";$("salesList").querySelectorAll("[data-delete]").forEach(b=>b.addEventListener("click",()=>{deleteId=b.dataset.delete;$("deleteDialog").showModal()}))}
 function refresh(){updateToday();updateSummary();updateHistory()}
 $("product").innerHTML=PRODUCTS.map((p,i)=>"<option value='"+i+"'>"+esc(p[0])+" — "+euro(p[1])+"</option>").join("");$("product").value=12;
 $("saleDate").value=today();$("summaryDate").value=today();$("historyDate").value=today();
 $("product").addEventListener("change",calc);$("quantity").addEventListener("input",calc);
-$("confirmOpen").addEventListener("click",()=>{const p=product(),q=Number($("quantity").value),date=$("saleDate").value;if(!date){alert("Escolhe a data da venda.");return}pending={id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),name:p[0],unitPrice:p[1],quantity:q,total:Math.round(p[1]*q*100)/100,date,createdAt:new Date().toISOString()};$("confirmText").textContent=q+" × "+p[0]+" = "+euro(pending.total)+". Registar esta venda no dia "+date+"?";$("confirmDialog").showModal()});
-$("cancelSale").onclick=()=>$("confirmDialog").close();$("saveSale").onclick=()=>{if(!pending)return;sales.push(pending);persist();pending=null;$("confirmDialog").close();refresh();$("quantity").value=1;calc()};
+$("minus").addEventListener("click",()=>changeQuantity(-1));$("plus").addEventListener("click",()=>changeQuantity(1));
+$("confirmOpen").addEventListener("click",()=>{const p=product(),q=validQuantity(),date=$("saleDate").value;if(q===null){alert("Introduz uma quantidade inteira entre 1 e 999.");$("quantity").focus();return}if(!date){alert("Escolhe a data da venda.");return}pending={id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),name:p[0],unitPrice:p[1],quantity:q,total:Math.round(p[1]*q*100)/100,date,createdAt:new Date().toISOString()};$("confirmText").textContent=q+" × "+p[0]+" = "+euro(pending.total)+". Registar esta venda no dia "+date+"?";$("confirmDialog").showModal()});
+$("cancelSale").onclick=()=>$("confirmDialog").close();$("saveSale").onclick=()=>{if(!pending)return;sales.push(pending);persist();pending=null;$("confirmDialog").close();refresh();$("quantity").value="1";calc()};
 $("cancelDelete").onclick=()=>$("deleteDialog").close();$("doDelete").onclick=()=>{sales=sales.filter(s=>s.id!==deleteId);persist();deleteId=null;$("deleteDialog").close();refresh()};
 $("summaryDate").addEventListener("change",updateSummary);$("historyDate").addEventListener("change",updateHistory);$("todayBtn").onclick=()=>{$("summaryDate").value=today();updateSummary()};$("allHistory").onclick=()=>{$("historyDate").value="";updateHistory()};
 $("csvBtn").onclick=()=>{const date=$("summaryDate").value||today(),list=daySales(date),rows=[["Produto","Quantidade","Preço unitário","Total","Data"],...list.map(s=>[s.name,s.quantity,s.unitPrice.toFixed(2).replace(".",","),s.total.toFixed(2).replace(".",","),s.date])];const csv="\uFEFF"+rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(";")).join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));a.download="feirinha-9B-"+date+".csv";a.click();URL.revokeObjectURL(a.href)};
